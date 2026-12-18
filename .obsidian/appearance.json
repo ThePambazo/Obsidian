@@ -1,5 +1,6 @@
 {
   "accentColor": "",
   "cssTheme": "Vanilla AMOLED",
-  "showRibbon": true
+  "showRibbon": true,
+  "theme": "obsidian"
 }
